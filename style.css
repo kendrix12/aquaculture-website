@@ -17,7 +17,26 @@ body {
     line-height: 1.6;
 }
 
-/* HEADER */
+section {
+    padding: 75px 8%;
+}
+
+section h2 {
+    color: #176b3a;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.section-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px;
+    color: #555;
+    font-size: 17px;
+}
+
+/* HEADER AND NAVIGATION */
 
 header {
     background: white;
@@ -26,7 +45,7 @@ header {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     position: relative;
     z-index: 1000;
 }
@@ -42,7 +61,6 @@ header {
     font-size: 15px;
 }
 
-
 nav {
     display: flex;
     align-items: center;
@@ -55,12 +73,24 @@ nav a {
     color: #333;
     font-size: 15px;
     font-weight: bold;
-    transition: 0.3s;
+    transition: color 0.3s;
 }
 
 nav a:hover {
     color: #299b55;
 }
+
+.menu-toggle {
+    display: none;
+    background: #176b3a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
 /* HERO SECTION */
 
 .hero {
@@ -69,15 +99,14 @@ nav a:hover {
             rgba(10, 55, 28, 0.45),
             rgba(10, 55, 28, 0.45)
         ),
-        url("./images/farm-background.jpg");
+        url("./farm-background.jpg") center / cover no-repeat,
+        #104d2c;
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
     color: white;
     text-align: center;
     padding: 150px 20px;
 }
+
 .hero h2 {
     color: white;
     font-size: 43px;
@@ -85,6 +114,7 @@ nav a:hover {
 }
 
 .hero p {
+    color: white;
     font-size: 19px;
     margin-bottom: 30px;
 }
@@ -97,24 +127,11 @@ nav a:hover {
     border-radius: 6px;
     text-decoration: none;
     font-weight: bold;
-    transition: 0.3s;
+    transition: background 0.3s;
 }
 
 .hero-button:hover {
     background: #e6f4e9;
-}
-
-/* GENERAL SECTIONS */
-
-section {
-    padding: 75px 8%;
-}
-
-section h2 {
-    color: #176b3a;
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 25px;
 }
 
 /* ABOUT SECTION */
@@ -133,12 +150,8 @@ section h2 {
 
 /* SERVICES SECTION */
 
-.section-intro {
-    text-align: center;
-    max-width: 700px;
-    margin: 0 auto 35px;
-    color: #555;
-    font-size: 17px;
+.services {
+    background: #f5f7f2;
 }
 
 .services-container {
@@ -151,11 +164,12 @@ section h2 {
 .service-card {
     background: white;
     width: 320px;
+    max-width: 100%;
     padding: 35px 25px;
     text-align: center;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
 }
 
 .service-card:hover {
@@ -182,7 +196,9 @@ section h2 {
 
 .products {
     background: white;
-}.products-container {
+}
+
+.products-container {
     display: flex;
     justify-content: center;
     gap: 25px;
@@ -192,11 +208,12 @@ section h2 {
 .product-card {
     background: #f5f7f2;
     width: 280px;
+    max-width: 100%;
     padding: 35px 25px;
     text-align: center;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s;
 }
 
 .product-card:hover {
@@ -224,6 +241,7 @@ section h2 {
 .gallery {
     background: #f5f7f2;
 }
+
 .gallery-container {
     display: flex;
     justify-content: center;
@@ -234,11 +252,12 @@ section h2 {
 .gallery-card {
     background: white;
     width: 300px;
+    max-width: 100%;
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
 }
 
 .gallery-card:hover {
@@ -274,23 +293,21 @@ section h2 {
 .contact-container {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 25px;
     flex-wrap: wrap;
-}
-.contact-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 25px;
-    flex-wrap: wrap;
+    width: 100%;
+    margin: 0 auto;
 }
 
 .contact-card {
     background: white;
     width: 280px;
+    max-width: 100%;
     padding: 30px 20px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
 .contact-card h3 {
@@ -302,16 +319,22 @@ section h2 {
     color: #555;
 }
 
+.phone-link {
+    color: #176b3a;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
 .whatsapp-button {
     display: inline-block;
     margin-top: 35px;
     background: #25d366;
-    color: white;
+    color: #104d2c;
     padding: 14px 30px;
     border-radius: 7px;
     text-decoration: none;
     font-weight: bold;
-    transition: 0.3s;
+    transition: background 0.3s;
 }
 
 .whatsapp-button:hover {
@@ -338,7 +361,7 @@ footer p {
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255,255,255,0.3);
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
     margin-top: 25px;
     padding-top: 20px;
     font-size: 14px;
@@ -347,7 +370,6 @@ footer p {
 /* MOBILE RESPONSIVENESS */
 
 @media (max-width: 768px) {
-
     header {
         flex-direction: column;
         gap: 20px;
@@ -358,13 +380,29 @@ footer p {
         font-size: 21px;
     }
 
-    nav {
+    .menu-toggle {
+        display: inline-block;
+    }
+
+    #main-nav {
+        display: none;
+    }
+
+    #main-nav.open {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
         justify-content: center;
         gap: 15px;
+        width: 100%;
     }
 
     nav a {
         font-size: 14px;
+    }
+
+    section {
+        padding: 50px 6%;
     }
 
     .hero {
@@ -377,10 +415,6 @@ footer p {
 
     .hero p {
         font-size: 16px;
-    }
-
-    section {
-        padding: 50px 6%;
     }
 
     .services-container,
@@ -396,71 +430,4 @@ footer p {
         width: 100%;
         max-width: 350px;
     }
-
-}
-.menu-toggle {
-    display: none;
-    background: #176b3a;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    padding: 10px 20px;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-@media (max-width: 768px) {
-    .menu-toggle {
-        display: inline-block;
-    }
-
-    #main-nav {
-        display: none;
-    }
-
-    #main-nav.open {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        width: 100%;
-    }
-}
-.phone-link {
-    color: #176b3a;
-    font-weight: bold;
-    text-decoration: underline;
-}
-/* FIX CONTACT CARD ALIGNMENT */
-
-.contact-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    width: 100%;
-    gap: 25px;
-    margin: 0 auto;
-}
-
-.contact-card {
-    width: 280px;
-    max-width: 100%;
-    margin: 0 auto;
-    text-align: center;
-    box-sizing: border-box;
-}
-
-@media (max-width: 768px) {
-
-    .contact-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .contact-card {
-        width: 90%;
-        max-width: 350px;
-        margin: 0 auto;
-    }
-
 }
