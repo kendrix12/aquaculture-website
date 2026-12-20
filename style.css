@@ -65,13 +65,15 @@ nav a:hover {
 
 .hero {
     background:
-        linear-gradient(rgba(10, 55, 28, 0.75), rgba(10, 55, 28, 0.75)),
-        url("images/farm-background.jpg");
+        linear-gradient(
+            rgba(10, 55, 28, 0.45),
+            rgba(10, 55, 28, 0.45)
+        ),
+        url("./images/farm-background.jpg");
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     color: white;
     text-align: center;
     padding: 150px 20px;
