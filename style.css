@@ -93,14 +93,19 @@ nav a:hover {
 
 /* HERO SECTION */
 
+/* HERO SECTION */
+
 .hero {
-    background:
+    background-image:
         linear-gradient(
-            rgba(10, 55, 28, 0.45),
-            rgba(10, 55, 28, 0.45)
+            rgba(10, 55, 28, 0.35),
+            rgba(10, 55, 28, 0.35)
         ),
-        url("./farm-background.jpg") center / cover no-repeat,
-        #104d2c;
+       url("./images/farm-background.jpg");
+    background-color: #104d2c;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     color: white;
     text-align: center;
@@ -430,4 +435,24 @@ footer p {
         width: 100%;
         max-width: 350px;
     }
+}
+/* CONTACT SECTION MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .whatsapp-button {
+        width: 100%;
+        max-width: 300px;
+    }
+
 }
